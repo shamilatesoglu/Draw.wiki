@@ -1,2 +1,0 @@
-Okey
--Oha
